@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ZHAYMORE BUILDING PRO Account</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/dashboard.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">ZHAYMORE BUILDING PRO</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../services.html">Services</a></li>
+                <li><a href="../shop/index.html">Shop</a></li>
+                <li><a href="../projects.html">Projects</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li><a href="login.html" class="logout">Logout</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section">
+        <div class="container">
+            <div class="dashboard-layout">
+                <!-- Sidebar Menu -->
+                <aside class="dashboard-sidebar">
+                    <div class="user-profile">
+                        <img src="../assets/images/team/user-avatar.jpg" alt="Profile">
+                        <h3>John Doe</h3>
+                        <p>john@example.com</p>
+                    </div>
+
+                    <nav class="dashboard-menu">
+                        <a href="dashboard.html" class="active">Dashboard</a>
+                        <a href="orders.html">My Orders</a>
+                        <a href="bookings.html">My Bookings</a>
+                        <a href="profile.html">Profile Settings</a>
+                        <a href="invoices.html">Invoices</a>
+                        <a href="messages.html">Messages</a>
+                        <a href="addresses.html">Saved Addresses</a>
+                    </nav>
+                </aside>
+
+                <!-- Main Content -->
+                <main class="dashboard-content">
+                    <h1>Welcome back, John!</h1>
+
+                    <!-- Quick Stats -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3>Active Orders</h3>
+                            <p class="stat-number">3</p>
+                            <a href="orders.html">View All</a>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Pending Bookings</h3>
+                            <p class="stat-number">1</p>
+                            <a href="bookings.html">View All</a>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Total Spent</h3>
+                            <p class="stat-number">₦152,340</p>
+                            <a href="orders.html">View History</a>
+                        </div>
+                        <div class="stat-card">
+                            <h3>Loyalty Points</h3>
+                            <p class="stat-number">1,523</p>
+                            <a href="#">Redeem</a>
+                        </div>
+                    </div>
+
+                    <!-- Recent Orders -->
+                    <div class="dashboard-section">
+                        <h2>Recent Orders</h2>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Date</th>
+                                    <th>Total</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#ORD-2024-06-21-001234</td>
+                                    <td>June 21, 2024</td>
+                                    <td>₦34,440</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                    <td><a href="orders.html">Details</a></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-2024-06-15-001233</td>
+                                    <td>June 15, 2024</td>
+                                    <td>₦52,000</td>
+                                    <td><span class="status shipped">Shipped</span></td>
+                                    <td><a href="orders.html">Details</a></td>
+                                </tr>
+                                <tr>
+                                    <td>#ORD-2024-06-10-001232</td>
+                                    <td>June 10, 2024</td>
+                                    <td>₦28,900</td>
+                                    <td><span class="status delivered">Delivered</span></td>
+                                    <td><a href="orders.html">Details</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- Recent Bookings -->
+                    <div class="dashboard-section">
+                        <h2>Recent Service Bookings</h2>
+                        <table class="dashboard-table">
+                            <thead>
+                                <tr>
+                                    <th>Service</th>
+                                    <th>Date</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Plumbing - Leak Repair</td>
+                                    <td>June 23, 2024</td>
+                                    <td><span class="status confirmed">Confirmed</span></td>
+                                    <td><a href="bookings.html">Details</a></td>
+                                </tr>
+                                <tr>
+                                    <td>House Cleaning</td>
+                                    <td>June 30, 2024</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                    <td><a href="bookings.html">Details</a></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </main>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 ZHAYMORE BUILDING PRO. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="../contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

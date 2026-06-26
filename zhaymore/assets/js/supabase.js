@@ -1,0 +1,4 @@
+const supabaseUrl="sb_publishable_Xw4yO_0hjKH0fmJRCZYL9Q_fthG6VZ9";
+const supabaseKey="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlmcGxqZXdldGV0dmx6ZmpheG9hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI0NDE5NzYsImV4cCI6MjA5ODAxNzk3Nn0.86o1JR1rL0c0eiMzl60pRiSJkOEHZpVpuy2u11E_xKg";
+
+const supabase = supabase.createClient(supabaseUrl, supabaseKey);

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - BuildPro</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/shop.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">BuildPro</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../about.html">About</a></li>
+                <li><a href="../services.html">Services</a></li>
+                <li><a href="index.html">Shop</a></li>
+                <li><a href="../projects.html">Projects</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+                <li><a href="../account/login.html">Account</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section">
+        <div class="container">
+            <h1>Checkout</h1>
+
+            <div class="checkout-layout">
+                <!-- Checkout Form -->
+                <form class="checkout-form">
+                    <!-- Customer Details -->
+                    <fieldset>
+                        <legend>Customer Details</legend>
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                        <input type="tel" placeholder="Phone Number" required>
+                    </fieldset>
+
+                    <!-- Delivery Address -->
+                    <fieldset>
+                        <legend>Delivery Address</legend>
+                        <input type="text" placeholder="Street Address" required>
+                        <input type="text" placeholder="City" required>
+                        <input type="text" placeholder="State" required>
+                        <input type="text" placeholder="ZIP Code" required>
+                    </fieldset>
+
+                    <!-- Shipping Method -->
+                    <fieldset>
+                        <legend>Shipping Method</legend>
+                        <label><input type="radio" name="shipping" value="standard" checked> Standard Delivery (3-5 days) - Free</label>
+                        <label><input type="radio" name="shipping" value="express"> Express Delivery (1-2 days) - ₦2,000</label>
+                    </fieldset>
+
+                    <!-- Payment Method -->
+                    <fieldset>
+                        <legend>Payment Method</legend>
+                        <label><input type="radio" name="payment" value="card" checked> Credit/Debit Card</label>
+                        <label><input type="radio" name="payment" value="transfer"> Bank Transfer</label>
+                        <label><input type="radio" name="payment" value="mobile"> Mobile Money (Flutterwave/Paystack)</label>
+                    </fieldset>
+
+                    <!-- Payment Details (Card) -->
+                    <fieldset id="card-details">
+                        <legend>Card Details</legend>
+                        <input type="text" placeholder="Cardholder Name" required>
+                        <input type="text" placeholder="Card Number" maxlength="16" required>
+                        <div class="card-row">
+                            <input type="text" placeholder="MM/YY" maxlength="5" required>
+                            <input type="text" placeholder="CVV" maxlength="3" required>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn btn-primary btn-large">Confirm Order</button>
+                </form>
+
+                <!-- Order Summary -->
+                <aside class="order-summary">
+                    <h2>Order Summary</h2>
+                    
+                    <div class="order-items">
+                        <div class="item">
+                            <span>PVC Pipe 4 inch x2</span>
+                            <span>₦11,000</span>
+                        </div>
+                        <div class="item">
+                            <span>Portland Cement 50kg x1</span>
+                            <span>₦3,800</span>
+                        </div>
+                        <div class="item">
+                            <span>Interior Paint 20L x1</span>
+                            <span>₦18,000</span>
+                        </div>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span>₦32,800</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping:</span>
+                        <span>Free</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax (5%):</span>
+                        <span>₦1,640</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total Amount:</span>
+                        <span>₦34,440</span>
+                    </div>
+
+                    <div class="security-badges">
+                        <p>🔒 Secure payment with SSL encryption</p>
+                        <p>✓ Verified by Payment Gateway</p>
+                        <p>✓ Money-back guarantee</p>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 BuildPro. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="../contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/payment.js"></script>
+</body>
+</html>
